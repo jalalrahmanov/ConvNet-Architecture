@@ -1,4 +1,4 @@
-# Landscape Classification with a CNN (PyTorch)
+# Landscape Classification with a CNN (PyTorch) - This is so important!
 
 A convolutional neural network (CNN) that classifies landscape photos into 6 classes: **buildings, forest, glacier, mountain, sea, street**. Built with PyTorch for the Data Science Academy Week 11 homework.
 
